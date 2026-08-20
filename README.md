@@ -45,6 +45,10 @@ Afficher toutes les options :
 ./macbook-checker.sh --help
 ```
 
+## Vérification sans script
+
+Si le vendeur refuse l'exécution du script, suivre le guide [VERIFICATION-MANUELLE.md](VERIFICATION-MANUELLE.md). Il regroupe les commandes macOS natives à saisir une par une, les résultats attendus et les vérifications à effectuer après l'effacement.
+
 ## Interprétation
 
 - `[ OK ]` : contrôle conforme ;
